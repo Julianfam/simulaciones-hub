@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var l;try{l=new URLSearchParams(location.search).get("lang");if(l!=="en"&&l!=="es")l=localStorage.getItem("mm_lang")||localStorage.getItem("hub_lang");}catch(e){}document.documentElement.lang=l==="es"?"es":"en";})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#04060f">
+<title>Tiny Worlds · Educational 3D simulations</title>
+<meta name="description" content="Tiny Worlds (Micro Mundos): free educational 3D simulations and games in English and Spanish. Explore a reef, travel as a red blood cell, journey through the brain and more.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tiny Worlds">
+<meta property="og:title" content="Tiny Worlds · Free educational 3D simulations">
+<meta property="og:description" content="Free educational 3D simulations and games: a tropical reef, the human body, the brain, the poles, the Solar System and more. English and Spanish.">
+<meta property="og:url" content="https://tiny-worlds-sims.vercel.app/">
+<meta property="og:image" content="https://tiny-worlds-sims.vercel.app/og.jpg">
+<meta property="og:image:alt" content="Tiny Worlds: a collage of the simulations">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tiny Worlds · Free educational 3D simulations">
+<meta name="twitter:description" content="Free educational 3D simulations and games: a tropical reef, the human body, the brain, the poles, the Solar System and more. English and Spanish.">
+<meta name="twitter:image" content="https://tiny-worlds-sims.vercel.app/og.jpg">
+<!-- tw-extras 2026-11-10: Vercel Web Analytics (cookieless) -->
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<meta name="apple-mobile-web-app-title" content="Tiny Worlds">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas><div id="grain" aria-hidden="true"></div>
+<header id="top">
+  <div class="brand"><img class="logo" src="favicon.svg" alt="" aria-hidden="true"><div><h1 id="bName"></h1><p id="bTag"></p></div></div>
+  <div class="tools"><span id="mode" class="pill"></span><button id="lang" class="pill" aria-label="Language / Idioma">ES</button></div>
+</header>
+<main>
+  <section id="secSims" aria-labelledby="pick">
+  <h2 id="pick"></h2>
+  <ul id="cards" role="list"></ul>
+  </section>
+  <section id="secGames" class="secGames" aria-labelledby="pickGames" hidden>
+  <div class="secHead">
+  <h2 id="pickGames" class="sec"></h2>
+  <p id="pickGamesBlurb" class="secBlurb" hidden></p>
+  </div>
+  <ul id="cardsGames" class="cards games" role="list"></ul>
+  </section>
+</main>
+<section id="suggest" class="suggest" aria-labelledby="suggestTitle">
+  <h2 id="suggestTitle"></h2>
+  <p id="suggestBlurb"></p>
+  <form id="suggestForm" class="suggestBox" novalidate>
+    <div class="suggestHoney" aria-hidden="true">
+      <label for="suggestCompany">Company</label>
+      <input type="text" id="suggestCompany" name="company" tabindex="-1" autocomplete="off">
+    </div>
+    <label class="suggestLabel" for="suggestProject"><span id="suggestProjectLbl"></span></label>
+    <select id="suggestProject" name="project" required></select>
+    <label class="suggestLabel" for="suggestText"><span id="suggestTextLbl"></span></label>
+    <textarea id="suggestText" name="text" required rows="4" maxlength="2000"></textarea>
+    <label class="suggestLabel" for="suggestName"><span id="suggestNameLbl"></span></label>
+    <input type="text" id="suggestName" name="name" autocomplete="name" maxlength="80">
+    <label class="suggestLabel" for="suggestEmail"><span id="suggestEmailLbl"></span></label>
+    <input type="email" id="suggestEmail" name="email" autocomplete="email" maxlength="200" inputmode="email">
+    <label class="suggestCheck" for="suggestNews">
+      <input type="checkbox" id="suggestNews" name="newsletter" value="yes">
+      <span id="suggestNewsLbl"></span>
+    </label>
+    <div class="suggestActions">
+      <button type="submit" id="suggestSend" class="pill"></button>
+    </div>
+    <p id="suggestStatus" class="suggestStatus" role="status" aria-live="polite" hidden></p>
+  </form>
+</section>
+<section id="donate" class="donate" aria-labelledby="donateTitle">
+  <h2 id="donateTitle"></h2>
+  <p id="donateBlurb"></p>
+  <div class="donateBox">
+    <span id="donateNet" class="donateNet"></span>
+    <code id="donateAddr"></code>
+    <div class="donateActions">
+      <button type="button" id="donateCopy" class="pill"></button>
+    </div>
+  </div>
+</section>
+<footer id="foot"></footer>
+<script src="config.js"></script>
+<script src="local.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
